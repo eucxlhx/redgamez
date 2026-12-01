@@ -1,0 +1,6 @@
+public/imagens/games/game_*
+
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
