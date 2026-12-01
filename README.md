@@ -122,4 +122,4 @@ Os testes incluíram compra e cancelamento com conferência do estoque, retirada
 
 No quiz principal, foram executadas 300 combinações de respostas. Investigação, ritmo calmo, jogo solo e puzzles colocaram Blue Prince em primeiro lugar. Construção, ritmo livre, companhia e liberdade criativa levaram a Minecraft. A interface também foi conferida em larguras de celular.
 
-[Resultados detalhados dos testes](docs/testes.md) · [Guia de instalação no Windows](INSTALAR-WINDOWS.md) · [Fontes das mídias](docs/midias.md)
+[Resultados detalhados dos testes](docs/testes.md) · [Fontes das mídias](docs/midias.md)
